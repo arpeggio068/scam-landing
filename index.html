@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>คำเตือนภัยจากมิจฉาชีพ | บริษัท มิจฉาชีพ จำกัด</title>
+  <style>
+    :root {
+      --primary: #b30000;
+      --secondary: #ff4d4d;
+      --light-bg: #fff5f5;
+      --text-dark: #330000;
+      --text-muted: #5a3c3c;
+      --radius: 12px;
+      font-family: "Prompt", "Noto Sans Thai", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(180deg, #fff5f5, #ffeaea);
+      color: var(--text-dark);
+    }
+
+    /* 🔹 Header */
+    header {
+      background: linear-gradient(90deg, var(--primary), #d10000);
+      color: white;
+      padding: 20px 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .logo {
+      width: 60px;
+      height: 60px;
+      background: white;
+      color: var(--primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 900;
+      box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      margin: 3px 0 0;
+      font-size: 14px;
+      color: #ffdddd;
+    }
+
+    /* 🔹 Main content */
+    main {
+      max-width: 850px;
+      margin: 40px auto;
+      background: white;
+      padding: 40px 50px;
+      border-radius: var(--radius);
+      box-shadow: 0 6px 25px rgba(180, 0, 0, 0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--primary);
+      font-size: 22px;
+      border-bottom: 2px solid var(--secondary);
+      padding-bottom: 8px;
+      margin-bottom: 25px;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.8;
+      text-align: justify;
+    }
+
+    strong {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    /* 🔹 Warning box */
+    .warning-box {
+      background: var(--light-bg);
+      border-left: 6px solid var(--primary);
+      padding: 20px;
+      border-radius: var(--radius);
+      margin: 25px 0;
+      box-shadow: 0 4px 10px rgba(255, 0, 0, 0.08);
+    }
+
+    .warning-box h3 {
+      margin: 0 0 10px 0;
+      color: var(--primary);
+      font-size: 18px;
+    }
+
+    ul {
+      color: var(--text-muted);
+      line-height: 1.8;
+      font-size: 16px;
+      padding-left: 25px;
+    }
+
+    /* 🔹 CTA */
+    .cta {
+      text-align: center;
+      margin-top: 25px;
+    }
+
+    .btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 12px 26px;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+      box-shadow: 0 4px 15px rgba(179, 0, 0, 0.3);
+    }
+
+    .btn:hover {
+      background: #990000;
+    }
+
+    /* 🔹 Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: var(--text-muted);
+      background: #fff1f1;
+      border-top: 2px solid #ffb3b3;
+      margin-top: 50px;
+    }
+
+    /* 🔹 Responsive */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+        padding: 15px;
+      }
+      .logo {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+      }
+      header h1 {
+        font-size: 22px;
+      }
+      main {
+        padding: 25px 20px;
+      }
+      p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔰 Header -->
+  <header>
+    <div class="logo">🔒</div>
+    <div>
+      <h1>บริษัท มิจฉาชีพ จำกัด</h1>
+      <p>คำเตือนความปลอดภัยทางการเงินและข้อมูลส่วนบุคคล</p>
+    </div>
+  </header>
+
+  <!-- 🧾 Main -->
+  <main>
+    <h2>🚨 คำเตือนสำคัญ โปรดอ่านก่อนดำเนินการใด ๆ 🚨</h2>
+
+    <p>
+      <strong>บริษัท มิจฉาชีพ จำกัด</strong> ขอแจ้งให้ทราบว่า หากท่านเข้ามายังหน้านี้โดยไม่ตั้งใจ
+      โปรดตระหนักว่า <strong>ท่านอาจกำลังตกอยู่ในความเสี่ยงจากขบวนการมิจฉาชีพออนไลน์</strong> 
+      ซึ่งอาจหลอกลวงให้ท่านติดตั้งโปรแกรมขโมยเงิน หรือเปิดบัญชีม้าเพื่อใช้ในการกระทำผิดกฎหมาย
+    </p>
+
+    <div class="warning-box">
+      <h3>❗ ท่านอาจกำลังตกเป็นเป้าหมายของมิจฉาชีพ</h3>
+      <ul>
+        <li>มีโอกาสถูก <strong>ติดตั้งโปรแกรมแอบขโมยเงินในบัญชีธนาคาร</strong></li>
+        <li>อาจถูกหลอกให้เปิด <strong>บัญชีม้า</strong> ซึ่งเป็นความผิดทางกฎหมาย</li>
+        <li>ข้อมูลส่วนตัว เช่น บัตรประชาชนหรือรหัส OTP อาจถูกนำไปใช้ในทางทุจริต</li>
+      </ul>
+    </div>
+
+    <p>
+      <strong>จงจำไว้ว่า “เงินทองไม่ใช่ของที่แจกกันได้ง่าย ๆ”</strong><br>
+      หากมีบุคคลใดติดต่อหรืออ้างตัวว่าเป็นเจ้าหน้าที่ พร้อมขอข้อมูลส่วนตัวหรือให้ติดตั้งแอปใด ๆ  
+      <strong>ให้หยุดทันที!</strong> และตรวจสอบกับธนาคารหรือหน่วยงานที่เกี่ยวข้องก่อนเสมอ
+    </p>
+
+    <p style="color:#b30000; font-weight:600; text-align:center; margin-top:30px;">
+      ⚠️ อย่าหลงเชื่อ! ป้องกันไว้ก่อน ดีกว่าเสียใจภายหลัง ⚠️
+    </p>
+
+    <div class="cta">
+      <button class="btn" onclick="alert('☎ โทรสายด่วนป้องกันภัยไซเบอร์: 1441')">
+        📞 ติดต่อหน่วยงานที่เกี่ยวข้อง
+      </button>
+    </div>
+  </main>
+
+  <!-- 🧩 Footer -->
+  <footer>
+    © 2025 บริษัท มิจฉาชีพ จำกัด — หน้านี้จัดทำขึ้นเพื่อให้ความรู้และเตือนภัยประชาชน<br>
+    โปรดอย่าให้ข้อมูลส่วนตัวกับบุคคลแปลกหน้า
+  </footer>
+
+</body>
+</html>
